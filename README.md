@@ -1,2 +1,44 @@
-# trashbot-diy
-DIY Bluetooth-controlled, 3D-printed trash collection robot based on SMARS.
+# TrashBot — Bluetooth-controlled SMARS trash loader
+
+A compact, 3D-printed tracked robot that can drive, scoop up small lightweight objects, lift them and dump them. Built by Jay Amiel Ajoc on the modular SMARS platform, with a modified two-servo straight-arm shovel and a companion Android BLE controller.
+
+<p align="center"><img src="docs/images/prototype.webp" alt="Finished white SMARS TrashBot with raised shovel" width="460"></p>
+
+## Build your own
+
+| Resource | What it contains |
+|---|---|
+| [Complete build guide](docs/build-guide.md) | Parts list, assembly, wiring, firmware installation, calibration and testing |
+| [Bill of materials](docs/bill-of-materials.md) | Electronics, printed parts and supporting hardware |
+| [Wiring diagram](docs/wiring.svg) | L293D shield, two N20 motors, MG90S, SG90, JDY-16 and 2S battery |
+| [SMARS original model and files](https://www.thingiverse.com/thing:2662828) | Download the original parts from the designer |
+| [Shovel source and modified-arm reference](models/README.md) | Original shovel download link and straight-extension design reference |
+| [Model provenance and printing notes](models/README.md) | Quantities, file names, source credits and usage restrictions |
+| [Prototype photo gallery](docs/photos.md) | Five photographs of the completed robot |
+| [BLE serial protocol](docs/protocol.md) | Command format for custom controllers |
+| [Arduino firmware V3](firmware/TRASHBOT_V3/TRASHBOT_V3.ino) | Recommended hardware UART and adjustable servo rates |
+| [Android controller](android/README.md) | Installation and availability |
+
+## What it uses
+
+- Arduino Uno and L293D Motor Shield V1
+- Left N20 geared DC motor (M1), right N20 geared DC motor (M2)
+- MG90S metal-gear lift servo (SER1 / D10); SG90 bucket-tilt servo (SER2 / D9)
+- JDY-16 Bluetooth Low Energy serial breakout
+- 2S rechargeable battery, nominal 7.4–7.6 V (battery and motor ratings must be checked)
+- SMARS chassis and 28 printed track links (14 per side)
+- Android phone: joystick, independent servo sliders, motor speed, servo speed and theme settings
+
+## Getting started
+
+1. Read the [build guide](docs/build-guide.md) and verify your components.
+2. Obtain the base and original shovel parts using the [model list](models/README.md). The exact modified extension is not yet publicly downloadable.
+3. Assemble and test the electronics with the [wiring diagram](docs/wiring.svg).
+4. Upload V3 firmware, install the controller APK and connect to JDY-16.
+5. Calibrate the two joints without a payload. Test the pickup and dumping sequence slowly.
+
+This is a manually controlled educational prototype, not an autonomous waste collection machine. The photos show the actual built robot; the battery wiring diagram is a functional reference, not a traced inspection of the exact battery connector. The newer app/firmware combination still needs physical regression testing.
+
+## Credits and usage
+
+SMARS is based on Kevin Thomas's [original modular robot](https://www.thingiverse.com/thing:2662828). The shovel is based on the [SMARS shovel attachment](https://www.thingiverse.com/thing:4238338), modified here to add an independently controlled straight second joint. See [model provenance](models/README.md) before redistributing or selling printed parts. Third-party STL files are linked to their original sources; the exact modified extension is not redistributed until its applicable license is confirmed. The guide and firmware describe the pictured build, not a complete released print kit.

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="860" viewBox="0 0 1260 860" role="img" aria-labelledby="title desc">
+<title id="title">TrashBot wiring reference</title>
+<desc id="desc">Single 2S battery supply to Arduino Uno and L293D motor shield, N20 motors on M1 and M2, MG90S on D10, SG90 on D9, JDY-16 UART transmit to Arduino RX D0 and common 5V and ground. A separate regulated servo supply is recommended if necessary.</desc>
+<defs>
+  <style>
+    text {font-family:Arial,Helvetica,sans-serif;fill:#182a3c}
+    .title{font-size:32px;font-weight:700}
+    .sub{font-size:18px;fill:#466275}
+    .name{font-size:19px;font-weight:700}
+    .label{font-size:16px;font-weight:600}
+    .small{font-size:14px;fill:#466275}
+    .port{font-size:16px;font-weight:700}
+    .block{fill:#fff;stroke:#a9bdc9;stroke-width:2}
+    .power{fill:none;stroke:#cd443e;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+    .gnd{fill:none;stroke:#253746;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+    .signal{fill:none;stroke:#b77a0b;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+    .motor{fill:none;stroke:#157aa0;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+    .wireless{fill:none;stroke:#7b5ea7;stroke-width:3;stroke-dasharray:7 7}
+  </style>
+</defs>
+<rect width="1260" height="860" rx="18" fill="#f4f7f9"/>
+<text class="title" x="34" y="54">TrashBot | wiring reference</text>
+<text class="sub" x="34" y="83">Arduino Uno + L293D Motor Shield V1 • 2S supply • JDY-16 BLE</text>
+
+<!-- Power -->
+<rect class="block" x="34" y="117" width="268" height="136" rx="12"/>
+<text class="name" x="52" y="148">2S rechargeable battery</text>
+<text class="small" x="52" y="172">7.4–7.6 V nominal</text>
+<text class="small" x="52" y="195">Rated switch + fuse recommended</text>
+<text class="label" x="234" y="218">+ VBAT</text>
+<text class="label" x="245" y="241">− GND</text>
+
+<!-- Wireless and serial -->
+<rect class="block" x="34" y="291" width="268" height="66" rx="12"/>
+<text class="name" x="52" y="320">Android • TrashBot</text>
+<text class="small" x="52" y="341">BLE commands, 9600 baud UART</text>
+<path class="wireless" d="M168 357 V388"/>
+<rect class="block" x="34" y="388" width="268" height="165" rx="12"/>
+<text class="name" x="52" y="419">JDY-16 BLE breakout</text>
+<text class="small" x="52" y="441">VCC marked 3.6–6 V</text>
+<text class="port" x="242" y="469">VCC</text>
+<text class="port" x="239" y="495">GND</text>
+<text class="port" x="241" y="521">TXD</text>
+<text class="small" x="52" y="542">RXD, PWRC, STAT not connected</text>
+
+<!-- Uno / shield -->
+<rect x="450" y="117" width="396" height="474" rx="13" fill="#e7f2f8" stroke="#2b7097" stroke-width="2.5"/>
+<text class="name" x="470" y="150">Arduino Uno + L293D shield V1</text>
+<text class="small" x="470" y="173">Shield stacked on Uno • AFMotor + Servo</text>
+<rect x="470" y="186" width="356" height="68" rx="8" fill="#fff" stroke="#bfd1dd"/>
+<text class="port" x="480" y="218">EXT_PWR +</text>
+<text class="port" x="480" y="242">EXT_PWR −</text>
+<text class="small" x="635" y="207">PWR jumper fitted*</text>
+<text class="small" x="635" y="230">Single-supply arrangement</text>
+
+<!-- Input wiring -->
+<path class="power" d="M302 213 H450"/>
+<path class="gnd" d="M302 237 H450"/>
+<rect x="470" y="427" width="172" height="126" rx="7" fill="#fff" stroke="#bfd1dd"/>
+<text class="port" x="480" y="469">5V</text>
+<text class="port" x="480" y="495">GND</text>
+<text class="port" x="480" y="521">D0 / RX</text>
+<path class="power" d="M302 465 H450"/>
+<path class="gnd" d="M302 491 H450"/>
+<path class="signal" d="M302 517 H450"/>
+<text class="small" x="480" y="544">D2 only for legacy mode</text>
+
+<!-- Right shield output ports -->
+<rect x="655" y="266" width="171" height="74" rx="7" fill="#fff" stroke="#bfd1dd"/>
+<text class="port" x="670" y="289">M1</text>
+<text class="port" x="670" y="325">M2</text>
+<circle cx="827" cy="279" r="4" fill="#157aa0"/><circle cx="827" cy="291" r="4" fill="#157aa0"/>
+<circle cx="827" cy="315" r="4" fill="#157aa0"/><circle cx="827" cy="327" r="4" fill="#157aa0"/>
+
+<rect x="655" y="366" width="171" height="77" rx="7" fill="#fff" stroke="#bfd1dd"/>
+<text class="port" x="668" y="390">SER1 / D10</text>
+<text class="small" x="668" y="413">Signal, 5V, GND</text>
+<rect x="655" y="461" width="171" height="77" rx="7" fill="#fff" stroke="#bfd1dd"/>
+<text class="port" x="668" y="485">SER2 / D9</text>
+<text class="small" x="668" y="508">Signal, 5V, GND</text>
+
+<!-- Motors -->
+<rect class="block" x="994" y="216" width="232" height="72" rx="10"/>
+<text class="name" x="1009" y="244">N20 • left track</text>
+<text class="small" x="1009" y="266">2 motor wires (M1)</text>
+<path class="motor" d="M846 279 H906 V235 H994 M846 291 H920 V249 H994"/>
+<rect class="block" x="994" y="304" width="232" height="72" rx="10"/>
+<text class="name" x="1009" y="332">N20 • right track</text>
+<text class="small" x="1009" y="354">2 motor wires (M2)</text>
+<path class="motor" d="M846 315 H920 V323 H994 M846 327 H906 V337 H994"/>
+
+<!-- Servos -->
+<rect class="block" x="994" y="389" width="232" height="89" rx="10"/>
+<text class="name" x="1009" y="417">MG90S • lift arm</text>
+<text class="small" x="1009" y="443">D10 / 5V / GND</text>
+<text class="small" x="1009" y="463">10–145° • default 130°</text>
+<path class="signal" d="M846 390 H895 V402 H994"/>
+<path class="power" d="M846 404 H883 V417 H994"/>
+<path class="gnd" d="M846 418 H871 V432 H994"/>
+<rect class="block" x="994" y="494" width="232" height="89" rx="10"/>
+<text class="name" x="1009" y="522">SG90 • bucket tilt</text>
+<text class="small" x="1009" y="548">D9 / 5V / GND</text>
+<text class="small" x="1009" y="568">50–170° • default 90°</text>
+<path class="signal" d="M846 485 H895 V507 H994"/>
+<path class="power" d="M846 499 H883 V522 H994"/>
+<path class="gnd" d="M846 513 H871 V537 H994"/>
+
+<!-- Footer legend & safety notes -->
+<line x1="36" y1="619" x2="1224" y2="619" stroke="#c9d7df"/>
+<path class="power" d="M40 644 H75"/><text class="label" x="83" y="650">Positive supply</text>
+<path class="gnd" d="M305 644 H340"/><text class="label" x="348" y="650">Ground / return</text>
+<path class="signal" d="M570 644 H605"/><text class="label" x="613" y="650">Signal</text>
+<path class="motor" d="M790 644 H825"/><text class="label" x="833" y="650">Motor outputs</text>
+<path class="wireless" d="M1012 644 H1047"/><text class="label" x="1055" y="650">BLE link</text>
+<rect x="34" y="675" width="1192" height="157" rx="11" fill="#fff4dc" stroke="#e0c17d" stroke-width="1.5"/>
+<text class="name" x="52" y="703">Power and safety notes</text>
+<text class="small" x="52" y="729">* One possible single-battery connection is shown; verify the prototype's actual battery connector and shield jumper before wiring.</text>
+<text class="small" x="52" y="750">Use the shield EXT_PWR or Uno DC jack with the jumper for a compatible shared supply, not both. Never apply raw 2S to 5V.</text>
+<text class="small" x="52" y="771">For servo jitter, use a separately regulated 5V servo supply: common ground, isolated servo red wires, signals remain D10/D9.</text>
+<text class="small" x="52" y="792">Verify motor voltage/stall current against L293D limits; check polarity and power ratings. Disconnect battery and JDY TXD for USB upload.</text>
+<text class="small" x="52" y="813">This is a functional connection diagram; confirm pin labels, servo connector orientation and board revision on your own hardware.</text>
+</svg>
