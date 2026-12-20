@@ -1,8 +1,8 @@
 # 3D printing files
 
-The following list identifies the STL files and measurements used on the photographed prototype. Obtain original models from the source pages. The exact modified straight extension has not yet been released publicly: the original attachment's redistribution/remix terms are not confirmed. This is a reference for the design, not a complete downloadable print kit.
+Download the two print archives used on the photographed prototype. Each includes an attribution and license notice. The STL geometry in the builder-supplied packages is unchanged; only the notices were added for public distribution. Both archives passed integrity checks.
 
-## Base model — [original SMARS files](https://www.thingiverse.com/thing:2662828)
+## Base — [SMARS_Base.zip](SMARS_Base.zip) · [original model](https://www.thingiverse.com/thing:2662828)
 
 | STL | Qty | Bounding box (mm; file axes) |
 |---|---:|---|
@@ -15,7 +15,7 @@ The following list identifies the STL files and measurements used on the photogr
 
 The assembled prototype uses **14 track links per side** (28 total). The original 9 V holder is optional because the actual robot has a 2S rechargeable pack; do not force an incompatible battery into it.
 
-## Attachment — [original shovel files](https://www.thingiverse.com/thing:4238338)
+## Attachment — [SMARS_Bulldozer.zip](SMARS_Bulldozer.zip) · [original shovel](https://www.thingiverse.com/thing:4238338)
 
 | STL | Qty | Bounding box (mm; file axes) |
 |---|---:|---|
@@ -24,7 +24,7 @@ The assembled prototype uses **14 track links per side** (28 total). The origina
 | `servo_extension_straight.stl` | 1 | 46.16 × 66.5 × 14.3 |
 | `shovel.stl` | 1 | 68 × 55.5 × 39.91 |
 
-The fourth part is the custom straight connector/servo-case extension (not yet publicly available for download). It provides the second powered joint. It is intended for an SG90-size microservo; microservo clone dimensions and horn geometry vary. Fit-check the actual MG90S and SG90 before assembly; do not assume all clones match perfectly.
+The fourth part is the custom straight connector/servo-case extension. It provides the second powered joint. It is intended for an SG90-size microservo; microservo clone dimensions and horn geometry vary. Fit-check the actual MG90S and SG90 before assembly; do not assume all clones match perfectly.
 
 ## Slicer starting points
 
@@ -36,6 +36,26 @@ The fourth part is the custom straight connector/servo-case extension (not yet p
 
 ## Source and license notices
 
-- Base: [SMARS modular robot, Thingiverse 2662828](https://www.thingiverse.com/thing:2662828), Kevin Thomas (tristomietitoredeituit). A [model index](https://centro3d.com/modelo/smars-modular-robot) lists CC BY-NC-SA 4.0; [another index](https://3dgo.app/models/thingiverse/2662828) reports that the original designer offers separate commercial licenses. Confirm the original model's applicable license before sharing or selling.
-- Shovel: [SMARS shovel, Thingiverse 4238338](https://www.thingiverse.com/thing:4238338). The original attachment was modified to incorporate the straight extension/second servo case. The original attachment's exact license and redistribution terms have not been confirmed.
-- This public guide links to original model pages rather than redistributing unverified third-party STL archives or derivative geometry. The creators retain their respective rights. Verify the specific applicable terms before printing, sharing, remixing, or selling. Do not assume commercial production is permitted.
+The original Thingiverse model license labels and the shovel's remix relationship were checked directly on December 20, 2026.
+
+| Work | Creator | Source | License displayed |
+|---|---|---|---|
+| SMARS modular robot | Kevin Thomas (tristomietitoredeituit) | [Thingiverse 2662828](https://www.thingiverse.com/thing:2662828) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Forklift module for SMARS (upstream) | Kevin Thomas (tristomietitoredeituit) | [Thingiverse 3027255](https://www.thingiverse.com/thing:3027255) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| SMARS - Shovel | bluino | [Thingiverse 4238338](https://www.thingiverse.com/thing:4238338) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Straight two-servo extension | Jay Amiel Ajoc / TrashBot DIY | This repository | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for the upstream-derived adaptation |
+
+Bluino's shovel is marked as a remix of the CC BY-NC-SA forklift module. We preserve the upstream non-commercial and share-alike terms for the adaptation and the modified straight extension, while acknowledging the CC BY 4.0 terms for Bluino's own contributions where applicable. Neither archive implies that any author endorses TrashBot. Use the models for non-commercial purposes in accordance with the applicable licenses; obtain separate permission from the relevant rightsholder(s) before commercial production or selling printed kits. 
+
+Attribution is provided both inside the ZIPs and in these standalone notices:
+- [SMARS base attribution](SMARS_Base_ATTRIBUTION.txt)
+- [Shovel and straight extension attribution](SMARS_Bulldozer_ATTRIBUTION.txt)
+
+These model licenses apply to the model files, not the Android APK or unrelated project files.
+
+## Archive checksums (SHA-256)
+
+```text
+df133447b102fa1f9a2ab74cab51a80ea5cc35fe58a96195ceeb658ac7fb1afe  SMARS_Base.zip
+50718c96c65ee2c2e73c0939a0dd782b22a9ec02df826df956e1d706935b3186  SMARS_Bulldozer.zip
+```

@@ -6,13 +6,13 @@
 
 ## 1. Prepare materials
 
-Use the [bill of materials](bill-of-materials.md) and obtain the [base and original shovel model files](../models/README.md). The exact straight-extension STL is not yet released publicly; making an identical mechanical build requires that part or a compatible independently designed replacement. The actual prototype uses two N20 geared DC motors, one MG90S metal-gear lift servo, one SG90 bucket servo, and a 2S rechargeable battery. The exact N20 voltage/gear ratio, stall current, battery capacity and battery connector were not supplied, so check them before purchase or wiring.
+Use the [bill of materials](bill-of-materials.md) and download the [base STL ZIP](../models/SMARS_Base.zip) and [modified bulldozer STL ZIP](../models/SMARS_Bulldozer.zip) (check the [model licenses](../models/README.md)). The actual prototype uses two N20 geared DC motors, one MG90S metal-gear lift servo, one SG90 bucket servo, and a 2S rechargeable battery. The exact N20 voltage/gear ratio, stall current, battery capacity and battery connector were not supplied, so check them before purchase or wiring.
 
 ## 2. Print the mechanical parts
 
-Download from the original model pages, and refer to the prototype part list below. The base uses six STL types and the modified attachment uses four. Print two driven wheels, two free wheels, 14 individual track links for each side (28 total), one chassis and the four attachment components. Retain the standard connector as required; print the original 9 V holder only if suitable for your battery. See [printing and file details](../models/README.md) for all names, quantities, dimensions and starting slicer settings.
+Unzip both print archives and refer to the prototype part list below. The base uses six STL types and the modified attachment uses four. Print two driven wheels, two free wheels, 14 individual track links for each side (28 total), one chassis and the four attachment components. Retain the standard connector as required; print the original 9 V holder only if suitable for your battery. See [printing and file details](../models/README.md) for all names, quantities, dimensions and starting slicer settings.
 
-The pictured prototype uses a straight combined connector and servo-holder extension, not a right-angle part. The exact modified STL is not yet publicly distributed. Do not rescale the entire mechanism to address a servo tolerance issue; test fit first.
+Use the supplied straight combined connector and servo-holder extension, not the earlier right-angle part. Do not rescale the entire mechanism to address a servo tolerance issue; test fit first.
 
 ## 3. Assemble the tracked chassis
 
@@ -88,7 +88,7 @@ References: [V1 motor power and jumper guide](https://learn.adafruit.com/adafrui
 
 ## 7. Install and connect the Android controller
 
-1. See [Android controller availability](../android/README.md) for the downloadable APK and installation instructions. Android may ask you to permit installation from the source. An APK signed differently from an existing installation may need the older app uninstalled first.
+1. Download [TrashBot-DIY-v1.0.apk](../android/TrashBot-DIY-v1.0.apk) and read the [installation instructions](../android/README.md). Android may ask you to permit installation from the source. An APK signed differently from an existing installation may need the older app uninstalled first.
 2. Start TrashBot in landscape. Grant the Nearby Devices/Bluetooth permissions (older Android requires location permission for device discovery, and may require Location enabled for scanning).
 3. Tap Connect and select **JDY-16**. The joystick on the left drives M1/M2; two sliders on the right control SER1 and SER2 independently. Set a low motor speed and low servo rate in Settings while calibrating.
 4. The app's motor-speed setting limits output. V3 firmware interprets the separate servo-rate commands. Older firmware versions may ignore the rate setting.
@@ -122,4 +122,4 @@ Commissioning checklist: battery polarity/rating verified; tracks rotate freely;
 
 ## 10. Credits and sharing
 
-[Original SMARS](https://www.thingiverse.com/thing:2662828) by Kevin Thomas; [original shovel module](https://www.thingiverse.com/thing:4238338); TrashBot's two-servo extension, controller integration and prototype by Jay Amiel Ajoc. See [original model links and license caveats](../models/README.md) before redistributing files or producing kits commercially.
+[Original SMARS](https://www.thingiverse.com/thing:2662828) by Kevin Thomas; [original shovel module](https://www.thingiverse.com/thing:4238338); TrashBot's two-servo extension, controller integration and prototype by Jay Amiel Ajoc. See [model licenses and source attribution](../models/README.md) before redistributing files or producing kits commercially.

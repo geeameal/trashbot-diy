@@ -36,7 +36,7 @@ Quantities describe the photographed TrashBot prototype unless marked recommende
 | `servo_extension_straight.stl` | 1 | Straight combined connector/servo case for the added joint |
 | `shovel.stl` | 1 | Collection bucket |
 
-Print at original scale (mm, 100%). Print extra track links if a link breaks during assembly. See [Original STL source links and print notes](../models/README.md). Optional hardware quantities depend on tolerance and the servo horns used.
+Print at original scale (mm, 100%). Print extra track links if a link breaks during assembly. See [STL downloads, source links and print notes](../models/README.md). Optional hardware quantities depend on tolerance and the servo horns used.
 
 ## Tools and consumables
 

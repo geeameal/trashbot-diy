@@ -1,0 +1,35 @@
+TrashBot dual-servo shovel — educational print files
+
+Original shovel module: SMARS - Shovel
+Creator: bluino
+Source: https://www.thingiverse.com/thing:4238338
+Shovel page license: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The source page identifies its upstream work:
+Forklift module for SMARS by Kevin Thomas (tristomietitoredeituit)
+https://www.thingiverse.com/thing:3027255
+Upstream license: Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Base platform: SMARS modular robot by Kevin Thomas
+https://www.thingiverse.com/thing:2662828
+CC BY-NC-SA 4.0
+
+Changes: Jay Amiel Ajoc's TrashBot adaptation adds a straight combined
+connector and servo holder (servo_extension_straight.stl) so two independent
+servo joints can lift and tip the shovel. The existing servo_case.stl,
+servo_connector.stl and shovel.stl are included in this four-part set.
+
+To respect underlying rights, the modified extension and adaptation of the
+upstream design are distributed for non-commercial use under CC BY-NC-SA 4.0.
+The original Bluino-authored contributions remain under CC BY 4.0 where
+applicable; this notice does not purport to revoke any original permissions,
+limit original material outside the scope of the upstream rights, or imply
+endorsement by any creator. If you adapt covered material, preserve required
+attribution, indicate your changes, and apply the applicable share-alike terms.
+Do not assume commercial sale, paid kit production or other commercial use
+of the upstream/modified designs is permitted without separate permission.
+There is no warranty. The model licenses do not apply to the APK.

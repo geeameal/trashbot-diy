@@ -11,13 +11,13 @@ A compact, 3D-printed tracked robot that can drive, scoop up small lightweight o
 | [Complete build guide](docs/build-guide.md) | Parts list, assembly, wiring, firmware installation, calibration and testing |
 | [Bill of materials](docs/bill-of-materials.md) | Electronics, printed parts and supporting hardware |
 | [Wiring diagram](docs/wiring.svg) | L293D shield, two N20 motors, MG90S, SG90, JDY-16 and 2S battery |
-| [SMARS original model and files](https://www.thingiverse.com/thing:2662828) | Download the original parts from the designer |
-| [Shovel source and modified-arm reference](models/README.md) | Original shovel download link and straight-extension design reference |
+| [SMARS base STL ZIP](models/SMARS_Base.zip) | Six chassis, wheel, track and connector file types |
+| [Dual-servo bulldozer STL ZIP](models/SMARS_Bulldozer.zip) | Four printed attachment parts, including the modified straight extension |
 | [Model provenance and printing notes](models/README.md) | Quantities, file names, source credits and usage restrictions |
 | [Prototype photo gallery](docs/photos.md) | Five photographs of the completed robot |
 | [BLE serial protocol](docs/protocol.md) | Command format for custom controllers |
 | [Arduino firmware V3](firmware/TRASHBOT_V3/TRASHBOT_V3.ino) | Recommended hardware UART and adjustable servo rates |
-| [Android controller](android/README.md) | Installation and availability |
+| [TrashBot DIY Android APK](android/TrashBot-DIY-v1.0.apk) | v1.0 download; [installation instructions](android/README.md) |
 
 ## What it uses
 
@@ -32,7 +32,7 @@ A compact, 3D-printed tracked robot that can drive, scoop up small lightweight o
 ## Getting started
 
 1. Read the [build guide](docs/build-guide.md) and verify your components.
-2. Obtain the base and original shovel parts using the [model list](models/README.md). The exact modified extension is not yet publicly downloadable.
+2. Download the two STL ZIPs above and print the parts using the [model list](models/README.md).
 3. Assemble and test the electronics with the [wiring diagram](docs/wiring.svg).
 4. Upload V3 firmware, install the controller APK and connect to JDY-16.
 5. Calibrate the two joints without a payload. Test the pickup and dumping sequence slowly.
@@ -41,4 +41,4 @@ This is a manually controlled educational prototype, not an autonomous waste col
 
 ## Credits and usage
 
-SMARS is based on Kevin Thomas's [original modular robot](https://www.thingiverse.com/thing:2662828). The shovel is based on the [SMARS shovel attachment](https://www.thingiverse.com/thing:4238338), modified here to add an independently controlled straight second joint. See [model provenance](models/README.md) before redistributing or selling printed parts. Third-party STL files are linked to their original sources; the exact modified extension is not redistributed until its applicable license is confirmed. The guide and firmware describe the pictured build, not a complete released print kit.
+SMARS is based on Kevin Thomas's [original modular robot](https://www.thingiverse.com/thing:2662828). The shovel is based on the [SMARS shovel attachment](https://www.thingiverse.com/thing:4238338), modified here to add an independently controlled straight second joint. See [model provenance](models/README.md) before redistributing or selling printed parts. The model archives include attribution and license notices. The base and the upstream forklift-derived adaptation are shared under CC BY-NC-SA 4.0 for non-commercial use; Bluino’s original contributions retain their applicable CC BY 4.0 terms. The Android APK is a separate free-to-download DIY edition. No commercial model-production permission is granted.

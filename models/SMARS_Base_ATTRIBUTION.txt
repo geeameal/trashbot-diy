@@ -1,0 +1,18 @@
+SMARS Base — educational print files
+
+Original work: SMARS modular robot
+Creator: Kevin Thomas (Thingiverse username tristomietitoredeituit)
+Source: https://www.thingiverse.com/thing:2662828
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+This archive contains builder-supplied copies of six original SMARS STL files.
+No geometry has been changed in this public packaging step. The files were
+repackaged with this attribution notice for TrashBot DIY by Jay Amiel Ajoc.
+
+You may share and adapt these models for non-commercial purposes, following
+the license conditions, including attribution and share-alike for adaptations.
+Commercial production or other commercial uses require appropriate separate
+permission from the relevant rightsholder(s). No endorsement or warranty is
+implied. The model license does not apply to the APK or other project files.
